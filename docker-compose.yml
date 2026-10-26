@@ -1,0 +1,16 @@
+
+services:
+  safesend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: safesend-ai
+    ports:
+      - "8000:8000"
+    environment:
+      ENVIRONMENT: production
+      CORS_ORIGINS: "http://localhost:8000,http://127.0.0.1:8000"
+      MODEL_DIR: /app/ml_models
+      REQUIRE_MODELS_ON_STARTUP: "true"
+      INFERENCE_TIMEOUT_SECONDS: "10"
+    restart: unless-stopped

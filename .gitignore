@@ -1,0 +1,45 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Logs
+*.log
+
+# Frontend dependencies and build cache
+frontend/node_modules/
+**/node_modules/
+frontend/.vite/
+frontend/coverage/
+
+# Local development and editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git and temporary files
+*.tmp
+*.bak
